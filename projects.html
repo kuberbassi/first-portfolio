@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects - Kuber Bassi</title>
+
+    <!-- SEO & Social Meta Tags -->
+    <meta name="description" content="Explore open-source projects, web applications, and repositories created by Kuber Bassi." />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo"><a href="index.html">Kuber Bassi</a></div>
+
+        <button class="menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" aria-label="Toggle Dark Mode Theme">
+                <img src="images/dark mode.png" alt="Theme icon" />
+            </button>
+            <a href="mailto:me@kuberbassi.com" class="contact-btn">Email Me</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Projects &amp; Code</h2>
+                    <p>A selection of personal projects, open-source repositories, and web applications.</p>
+                </div>
+
+                <!-- Projects Header Controls -->
+                <div class="projects-header">
+                    <h3>⚡ Live GitHub Repositories</h3>
+                    <div class="search-bar">
+                        <input type="text" id="project-search" placeholder="🔍 Search projects by tech or name..." aria-label="Search projects" />
+                    </div>
+                </div>
+
+                <!-- Dynamic Projects Grid -->
+                <div id="github-projects" class="projects-grid">
+                    <!-- Populated dynamically via script.js -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="footer-logo">Kuber Bassi</a>
+            <p>&copy; 2026 Kuber Bassi. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/kuberbassi" target="_blank" rel="noopener" class="repo-link">GitHub Profile</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Interactivity Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Kuber Bassi</title>
+
+    <!-- SEO & Social Meta Tags -->
+    <meta name="description" content="Get in touch with Kuber Bassi for project inquiries, collaborations, or questions." />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo"><a href="index.html">Kuber Bassi</a></div>
+
+        <button class="menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" aria-label="Toggle Dark Mode Theme">
+                <img src="images/dark mode.png" alt="Theme icon" />
+            </button>
+            <a href="mailto:me@kuberbassi.com" class="contact-btn">Email Me</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Let's Connect</h2>
+                    <p>Have a project idea, collaboration request, or just want to say hello? Reach out anytime!</p>
+                </div>
+
+                <div class="contact-container">
+                    <!-- Direct Contact & Socials -->
+                    <div class="contact-info-card">
+                        <h3>Direct Reach & Socials</h3>
+                        <p>Feel free to copy my email address or connect via your preferred social platform.</p>
+
+                        <!-- Copy Email Box -->
+                        <div class="email-box">
+                            <span class="email-address">✉️ me@kuberbassi.com</span>
+                            <button id="copy-email-btn" class="copy-btn">Copy Email</button>
+                        </div>
+
+                        <!-- Social Grid -->
+                        <div class="social-grid">
+                            <a href="mailto:me@kuberbassi.com" target="_blank" rel="noopener" class="social-card">
+                                <img src="icons/email.svg" alt="Email Icon" />
+                                <span>Email</span>
+                            </a>
+                            <a href="https://github.com/kuberbassi" target="_blank" rel="noopener" class="social-card">
+                                <img src="icons/github.svg" alt="GitHub Icon" />
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://linkedin.com/in/kuberbassi" target="_blank" rel="noopener" class="social-card">
+                                <img src="icons/linkedin.svg" alt="LinkedIn Icon" />
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://instagram.com/kuber.bassi" target="_blank" rel="noopener" class="social-card">
+                                <img src="icons/instagram.svg" alt="Instagram Icon" />
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Form -->
+                    <div class="contact-form-card">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Hi Kuber, I'd like to collaborate on..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn dark" style="width: 100%;">Send Message &rarr;</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="footer-logo">Kuber Bassi</a>
+            <p>&copy; 2026 Kuber Bassi. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/kuberbassi" target="_blank" rel="noopener" class="repo-link">GitHub Profile</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Interactivity Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

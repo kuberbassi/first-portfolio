@@ -25,3 +25,17 @@ A clean, responsive, high-performance portfolio website built with HTML5, CSS3, 
 - **Typography**: Media Sans (Condensed &amp; Extended), SF Pro Display
 - **Integrations**: GitHub REST API (Live Repository &amp; Language Data)
 - **Deployment &amp; Hosting**: GitHub Pages
+
+---
+
+## Setup
+
+No packages or build tools needed (plain HTML/CSS/JS).
+
+```bash
+git clone https://github.com/kuberbassi/first-portfolio.git
+cd first-portfolio
+
+# Open index.html directly, or run a local static server:
+npx serve .
+```

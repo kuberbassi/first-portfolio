@@ -3,6 +3,8 @@
 // ===================================
 
 document.addEventListener('DOMContentLoaded', () => {
+    const year = new Date().getFullYear();
+    document.querySelectorAll('.copyright-year').forEach(el => { el.textContent = year <= 2026 ? '2026' : `2026-${String(year).slice(-2)}`; });
     initTheme();
     initNavigation();
     initActiveNavLinks();

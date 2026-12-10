@@ -1109,3 +1109,23 @@ section {
     text-align: center;
   }
 }
+@media (max-width: 768px) {
+  .navbar { gap: .75rem; padding-inline: 1rem; }
+  .logo { margin-right: auto; min-width: 0; }
+  .logo a { font-size: 1.65rem; letter-spacing: 0; white-space: nowrap; }
+  .menu-toggle { order: 3; width: 44px; height: 44px; flex: 0 0 44px; }
+  .nav-actions { gap: .5rem; }
+  .nav-actions .contact-btn { display: none; }
+  .theme-toggle { width: 44px; height: 44px; box-shadow: none; }
+  .hero { padding: 2.5rem 1rem 3rem; }
+  .hero .intro { max-width: 32rem; line-height: 1.4; }
+  #hero-bold, .bold-text { font-size: clamp(2.5rem, 13vw, 6rem); letter-spacing: 0; }
+  #hero-outline, .outline-text { font-size: clamp(2rem, 10.8vw, 5rem); letter-spacing: 0; margin: 0 0 1rem; }
+  .hero-img { width: min(65vw, 260px); height: auto; max-height: none; margin: .75rem 0; }
+  .badge-pill { max-width: 100%; font-size: .8rem; }
+  .projects-grid { grid-template-columns: minmax(0, 1fr); }
+  .bento-card, .contact-info-card, .contact-form-card { padding: 1.5rem; }
+  .email-box { flex-wrap: wrap; }
+  .email-address { overflow-wrap: anywhere; }
+  .footer-content { gap: 1rem; }
+}

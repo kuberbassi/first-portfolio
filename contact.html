@@ -10,7 +10,7 @@
     <meta name="description" content="Get in touch with Kuber Bassi for project inquiries, collaborations, or questions." />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css" />
@@ -19,24 +19,7 @@
 
 <body>
     <!-- Navbar -->
-    <header class="navbar">
-        <div class="logo"><a href="index.html">Kuber Bassi</a></div>
-
-        <button class="menu-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false"><i class="ph ph-list" aria-hidden="true"></i></button>
-
-        <ul class="nav-links">
-            <li><a href="about.html">About</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
-        </ul>
-
-        <div class="nav-actions">
-            <button class="theme-toggle" aria-label="Toggle Dark Mode Theme">
-                <i class="ph ph-moon" aria-hidden="true"></i>
-            </button>
-            <a href="mailto:me@kuberbassi.com" class="contact-btn">Email Me</a>
-        </div>
-    </header>
+    <div data-shared-nav></div>
 
     <!-- Main Content -->
     <main class="main-content">
@@ -78,15 +61,10 @@
     </main>
 
     <!-- Footer -->
-    <footer class="footer"><div class="container footer-content">
-            <p>&copy; <span class="copyright-year">2025-26</span> <a href="https://kuberbassi.com" target="_blank" rel="noopener noreferrer">Kuber Bassi</a></p>
-            <nav class="footer-links" aria-label="Footer links">
-                <a href="https://github.com/kuberbassi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="ph ph-github-logo" aria-hidden="true"></i></a>
-                <a href="mailto:me@kuberbassi.com" aria-label="Email Kuber Bassi"><i class="ph ph-envelope-simple" aria-hidden="true"></i></a>
-            </nav>
-        </div></footer>
+    <div data-shared-footer></div>
 
     <!-- Global Interactivity Script -->
+    <script src="shared.js"></script>
     <script src="script.js"></script>
 </body>
 

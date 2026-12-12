@@ -1181,3 +1181,6 @@ section {
 .card-footer { gap: 12px; justify-content: flex-start; flex-wrap: wrap; }
 .card-footer .repo-link { margin-left: auto; }
 @media (max-width: 768px) { .footer-content { flex-direction: row; } .logo a { font-size: 1.65rem; } }
+.theme-toggle { color: var(--color-text); }
+body.dark-mode .theme-toggle { color: #fff; }
+.theme-toggle i { display: inline-block; line-height: 1; }

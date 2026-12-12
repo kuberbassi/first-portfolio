@@ -29,7 +29,7 @@ function initTheme() {
     }
 
     if (themeToggleBtn) {
-        const syncIcon = () => { const icon = themeToggleBtn.querySelector('i'); if (icon) icon.className = document.body.classList.contains('dark-mode') ? 'ph ph-sun' : 'ph ph-moon'; };
+        const syncIcon = () => { const dark = document.body.classList.contains('dark-mode'); const icon = themeToggleBtn.querySelector('i'); if (icon) icon.className = dark ? 'ph ph-sun' : 'ph ph-moon'; themeToggleBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode'); };
         syncIcon();
         themeToggleBtn.addEventListener('click', () => {
             document.body.classList.toggle('dark-mode');

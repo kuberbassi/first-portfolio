@@ -48,25 +48,36 @@ function initNavigation() {
     const navLinks = document.querySelector('.nav-links');
 
     if (menuToggle && navLinks) {
+        const mobile = window.matchMedia('(max-width: 768px)');
+        const setOpen = (open) => {
+            navLinks.classList.toggle('show', open);
+            menuToggle.setAttribute('aria-expanded', String(open));
+            menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+            navLinks.inert = mobile.matches && !open;
+            const icon = menuToggle.querySelector('i');
+            if (icon) icon.className = open ? 'ph ph-x' : 'ph ph-list';
+        };
+        setOpen(false);
         menuToggle.addEventListener('click', (e) => {
             e.stopPropagation();
-            const isOpen = navLinks.classList.toggle('show');
-            menuToggle.setAttribute('aria-expanded', isOpen);
+            setOpen(!navLinks.classList.contains('show'));
         });
 
         document.addEventListener('click', (e) => {
             if (navLinks.classList.contains('show') && !navLinks.contains(e.target) && e.target !== menuToggle) {
-                navLinks.classList.remove('show');
-                menuToggle.setAttribute('aria-expanded', 'false');
+                setOpen(false);
             }
         });
 
         navLinks.addEventListener('click', (e) => {
             if (e.target.tagName === 'A') {
-                navLinks.classList.remove('show');
-                menuToggle.setAttribute('aria-expanded', 'false');
+                setOpen(false);
             }
         });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navLinks.classList.contains('show')) { setOpen(false); menuToggle.focus(); }
+        });
+        mobile.addEventListener('change', () => setOpen(false));
     }
 }
 

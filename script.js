@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initActiveNavLinks();
     initHeroParallax();
     initGithubProjects();
-    initContactFeatures();
 });
 
 /* ===================================
@@ -30,10 +29,13 @@ function initTheme() {
     }
 
     if (themeToggleBtn) {
+        const syncIcon = () => { const icon = themeToggleBtn.querySelector('i'); if (icon) icon.className = document.body.classList.contains('dark-mode') ? 'ph ph-sun' : 'ph ph-moon'; };
+        syncIcon();
         themeToggleBtn.addEventListener('click', () => {
             document.body.classList.toggle('dark-mode');
             const isDark = document.body.classList.contains('dark-mode');
             localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
+            syncIcon();
         });
     }
 }
@@ -183,53 +185,12 @@ function initGithubProjects() {
                 </div>
                 <p class="project-desc">${escapeHtml(repo.description || "Personal project and codebase repository.")}</p>
                 <div class="card-footer">
-                    <span class="stat"><i class="ph ph-star" aria-hidden="true"></i> ${repo.stargazers_count}</span>
-                    <span class="stat"><i class="ph ph-git-fork" aria-hidden="true"></i> ${repo.forks_count}</span>
+                    <span class="stat" aria-label="${repo.stargazers_count} stars"><i class="ph ph-star" aria-hidden="true"></i> ${repo.stargazers_count} stars</span>
+                    <span class="stat" aria-label="${repo.forks_count} forks"><i class="ph ph-git-fork" aria-hidden="true"></i> ${repo.forks_count} forks</span>
                     <a href="${repo.html_url}" target="_blank" rel="noopener" class="repo-link">Source &rarr;</a>
                 </div>
             </div>
         `).join('');
-    }
-}
-
-/* ===================================
-   Contact Form & Copy Utilities
-=================================== */
-function initContactFeatures() {
-    const copyBtn = document.getElementById('copy-email-btn');
-    if (copyBtn) {
-        copyBtn.addEventListener('click', () => {
-            const email = "me@kuberbassi.com";
-            navigator.clipboard.writeText(email).then(() => {
-                const originalText = copyBtn.innerText;
-                copyBtn.innerText = "Email copied";
-                copyBtn.classList.add('copied');
-                setTimeout(() => {
-                    copyBtn.innerText = originalText;
-                    copyBtn.classList.remove('copied');
-                }, 2000);
-            }).catch(err => {
-                console.error("Failed to copy email:", err);
-            });
-        });
-    }
-
-    const contactForm = document.getElementById('contact-form');
-    if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const submitBtn = contactForm.querySelector('button[type="submit"]');
-            const originalBtnText = submitBtn.innerText;
-            submitBtn.innerText = "Sending...";
-            submitBtn.disabled = true;
-
-            setTimeout(() => {
-                alert("Thank you! Your message has been sent successfully.");
-                contactForm.reset();
-                submitBtn.innerText = originalBtnText;
-                submitBtn.disabled = false;
-            }, 1000);
-        });
     }
 }
 

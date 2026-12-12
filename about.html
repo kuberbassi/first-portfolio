@@ -32,7 +32,7 @@
 
         <div class="nav-actions">
             <button class="theme-toggle" aria-label="Toggle Dark Mode Theme">
-                <img src="images/dark mode.png" alt="Theme icon" />
+                <i class="ph ph-moon" aria-hidden="true"></i>
             </button>
             <a href="mailto:me@kuberbassi.com" class="contact-btn">Email Me</a>
         </div>
@@ -144,15 +144,13 @@
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <a href="index.html" class="footer-logo">Kuber Bassi</a>
-            <p>&copy; <span class="copyright-year">2025-26</span> <a href="https://kuberbassi.com" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none">Kuber Bassi</a></p>
-            <div class="footer-links">
-                <a href="https://github.com/kuberbassi" target="_blank" rel="noopener" class="repo-link">GitHub Profile</a>
-            </div>
-        </div>
-    </footer>
+    <footer class="footer"><div class="container footer-content">
+            <p>&copy; <span class="copyright-year">2025-26</span> <a href="https://kuberbassi.com" target="_blank" rel="noopener noreferrer">Kuber Bassi</a></p>
+            <nav class="footer-links" aria-label="Footer links">
+                <a href="https://github.com/kuberbassi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="ph ph-github-logo" aria-hidden="true"></i></a>
+                <a href="mailto:me@kuberbassi.com" aria-label="Email Kuber Bassi"><i class="ph ph-envelope-simple" aria-hidden="true"></i></a>
+            </nav>
+        </div></footer>
 
     <!-- Global Interactivity Script -->
     <script src="script.js"></script>

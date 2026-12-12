@@ -1158,3 +1158,26 @@ section {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Shared navigation, contact and footer refinements. */
+.logo a { font-size: clamp(1.8rem, 2.5vw, 2.2rem); font-weight: normal; letter-spacing: .01em; }
+.nav-links { gap: clamp(1.5rem, 3vw, 3rem); font-size: .9rem; letter-spacing: .08em; }
+.theme-toggle { width: 44px; height: 44px; padding: 0; box-shadow: none; }
+.theme-toggle i { font-size: 22px; }
+.section-header h2, .stat-number, .footer-logo { font-weight: normal; letter-spacing: .02em; }
+.contact-container { display: block; max-width: 760px; margin-inline: auto; }
+.contact-info-card > p { color: var(--color-muted); margin-bottom: 1.5rem; }
+.social-card .ph { font-size: 24px; }
+.social-card:hover .ph { color: inherit; }
+.footer-content { flex-direction: row; justify-content: space-between; text-align: left; flex-wrap: nowrap; }
+.footer-content p { white-space: nowrap; }
+.footer-content p a { color: var(--color-text); text-decoration: none; font-weight: 600; }
+.footer-links { display: flex; align-items: center; gap: 8px; }
+.footer-links a { display: grid; place-items: center; width: 44px; height: 44px; color: var(--color-text); text-decoration: none; border-radius: 8px; font-size: 21px; }
+.footer-links a:hover { background: var(--color-border); }
+.project-card { min-width: 0; }
+.card-header h3 { overflow-wrap: anywhere; min-width: 0; }
+.lang-badge { white-space: nowrap; }
+.card-footer { gap: 12px; justify-content: flex-start; flex-wrap: wrap; }
+.card-footer .repo-link { margin-left: auto; }
+@media (max-width: 768px) { .footer-content { flex-direction: row; } .logo a { font-size: 1.65rem; } }

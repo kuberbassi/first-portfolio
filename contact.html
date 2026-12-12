@@ -32,7 +32,7 @@
 
         <div class="nav-actions">
             <button class="theme-toggle" aria-label="Toggle Dark Mode Theme">
-                <img src="images/dark mode.png" alt="Theme icon" />
+                <i class="ph ph-moon" aria-hidden="true"></i>
             </button>
             <a href="mailto:me@kuberbassi.com" class="contact-btn">Email Me</a>
         </div>
@@ -51,53 +51,26 @@
                     <!-- Direct Contact & Socials -->
                     <div class="contact-info-card">
                         <h3>Direct Reach & Socials</h3>
-                        <p>Feel free to copy my email address or connect via your preferred social platform.</p>
-
-                        <!-- Copy Email Box -->
-                        <div class="email-box">
-                            <span class="email-address"><i class="ph ph-envelope-simple" aria-hidden="true"></i> me@kuberbassi.com</span>
-                            <button id="copy-email-btn" class="copy-btn">Copy Email</button>
-                        </div>
-
-                        <!-- Social Grid -->
+                        <p>Choose how you would like to get in touch.</p>
+                        <!-- Contact links -->
                         <div class="social-grid">
                             <a href="mailto:me@kuberbassi.com" target="_blank" rel="noopener" class="social-card">
-                                <img src="icons/email.svg" alt="Email Icon" />
+                                <i class="ph ph-envelope-simple" aria-hidden="true"></i>
                                 <span>Email</span>
                             </a>
                             <a href="https://github.com/kuberbassi" target="_blank" rel="noopener" class="social-card">
-                                <img src="icons/github.svg" alt="GitHub Icon" />
+                                <i class="ph ph-github-logo" aria-hidden="true"></i>
                                 <span>GitHub</span>
                             </a>
                             <a href="https://linkedin.com/in/kuberbassi" target="_blank" rel="noopener" class="social-card">
-                                <img src="icons/linkedin.svg" alt="LinkedIn Icon" />
+                                <i class="ph ph-linkedin-logo" aria-hidden="true"></i>
                                 <span>LinkedIn</span>
                             </a>
                             <a href="https://instagram.com/kuber.bassi" target="_blank" rel="noopener" class="social-card">
-                                <img src="icons/instagram.svg" alt="Instagram Icon" />
+                                <i class="ph ph-instagram-logo" aria-hidden="true"></i>
                                 <span>Instagram</span>
                             </a>
                         </div>
-                    </div>
-
-                    <!-- Interactive Form -->
-                    <div class="contact-form-card">
-                        <h3>Send a Message</h3>
-                        <form id="contact-form">
-                            <div class="form-group">
-                                <label for="name">Your Name</label>
-                                <input type="text" id="name" name="name" placeholder="John Doe" required />
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Your Email</label>
-                                <input type="email" id="email" name="email" placeholder="john@example.com" required />
-                            </div>
-                            <div class="form-group">
-                                <label for="message">Message</label>
-                                <textarea id="message" name="message" rows="5" placeholder="Hi Kuber, I'd like to collaborate on..." required></textarea>
-                            </div>
-                            <button type="submit" class="btn dark" style="width: 100%;">Send Message &rarr;</button>
-                        </form>
                     </div>
                 </div>
             </div>
@@ -105,15 +78,13 @@
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <a href="index.html" class="footer-logo">Kuber Bassi</a>
-            <p>&copy; <span class="copyright-year">2025-26</span> <a href="https://kuberbassi.com" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none">Kuber Bassi</a></p>
-            <div class="footer-links">
-                <a href="https://github.com/kuberbassi" target="_blank" rel="noopener" class="repo-link">GitHub Profile</a>
-            </div>
-        </div>
-    </footer>
+    <footer class="footer"><div class="container footer-content">
+            <p>&copy; <span class="copyright-year">2025-26</span> <a href="https://kuberbassi.com" target="_blank" rel="noopener noreferrer">Kuber Bassi</a></p>
+            <nav class="footer-links" aria-label="Footer links">
+                <a href="https://github.com/kuberbassi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="ph ph-github-logo" aria-hidden="true"></i></a>
+                <a href="mailto:me@kuberbassi.com" aria-label="Email Kuber Bassi"><i class="ph ph-envelope-simple" aria-hidden="true"></i></a>
+            </nav>
+        </div></footer>
 
     <!-- Global Interactivity Script -->
     <script src="script.js"></script>

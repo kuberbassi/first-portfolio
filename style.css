@@ -1187,12 +1187,13 @@ body.dark-mode .theme-toggle { color: #fff; }
 
 /* On small screens keep the portrait layered into the headline. */
 @media (max-width: 768px) {
-  .hero { min-height: calc(100svh - var(--nav-h)); justify-content: center; }
-  .hero-content { display: grid; grid-template-columns: 1fr; justify-items: center; }
+  .hero { min-height: calc(100svh - var(--nav-h)); justify-content: center; padding-block: 2rem 3rem; }
+  .hero-content { display: flex; flex-direction: column; align-items: center; }
   .hero .intro { max-width: 30rem; }
-  #hero-bold { grid-column: 1; grid-row: 3; z-index: 1; }
-  #hero-outline { grid-column: 1; grid-row: 4; z-index: 1; align-self: start; margin-top: 0; margin-bottom: 0; }
-  .hero-img { grid-column: 1; grid-row: 3 / 5; position: relative; z-index: 3; align-self: end; width: min(54vw, 240px); max-width: min(54vw, 240px); margin: 3.5rem 0 -1rem; }
-  .location { margin-top: 1.3rem; }
+  #hero-bold { order: 1; z-index: 1; margin-top: 1rem; }
+  #hero-outline { order: 2; z-index: 1; margin: .1rem 0 0; }
+  .hero-img { order: 3; position: relative; z-index: 3; width: min(54vw, 240px); max-width: min(54vw, 240px); margin: -0.25rem 0 0; }
+  .location { order: 4; margin-top: -0.25rem; }
+  .hero-buttons { order: 5; }
   .hero-buttons { gap: .75rem; }
 }

@@ -1199,13 +1199,10 @@ body.dark-mode .theme-toggle { color: #fff; }
 }
 
 /* Cross-page navigation and a compact, opaque mobile menu. */
-@view-transition { navigation: auto; }
 @media (prefers-reduced-motion: no-preference) {
-  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 220ms; }
+  .main-content { animation: page-enter 240ms ease-out both; }
 }
-@media (prefers-reduced-motion: reduce) {
-  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
-}
+@keyframes page-enter { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 768px) {
   .menu-toggle { display: grid; place-items: center; border-radius: 10px; }
   .menu-toggle i { transition: transform 200ms ease; }

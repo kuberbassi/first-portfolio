@@ -1129,3 +1129,32 @@ section {
   .email-address { overflow-wrap: anywhere; }
   .footer-content { gap: 1rem; }
 }
+
+/* Refined proportions while retaining the layered portrait and existing motion. */
+.hero { padding: clamp(2rem, 5vh, 4rem) 1.5rem 4rem; }
+.hero-content { gap: 0; }
+.hero .intro { max-width: 58rem; line-height: 1.35; margin: .5rem 0; }
+#hero-bold, .bold-text { font-size: clamp(4.5rem, 11.6vw, 12rem); letter-spacing: .01em; }
+#hero-outline, .outline-text { font-size: clamp(3.8rem, 9.9vw, 10.2rem); letter-spacing: .01em; }
+.hero-img { max-width: clamp(230px, 25vw, 350px); }
+.location { box-shadow: var(--shadow-sm); }
+.location .ph, .bento-card h3 .ph, .email-address .ph, .projects-header h3 .ph { font-size: 1.15em; vertical-align: middle; }
+.menu-toggle .ph { display: block; }
+.nav-links a:focus-visible, .btn:focus-visible, .theme-toggle:focus-visible { outline: 2px solid var(--color-text); outline-offset: 4px; }
+.bento-card, .project-card, .contact-info-card, .contact-form-card { min-width: 0; }
+.card-footer .stat { display: inline-flex; align-items: center; gap: 4px; }
+@media (max-width: 768px) {
+  .hero { padding: 2.5rem 1rem 3rem; }
+  #hero-bold, .bold-text { font-size: clamp(2.5rem, 13vw, 6rem); }
+  #hero-outline, .outline-text { font-size: clamp(2rem, 10.8vw, 5rem); }
+  .hero-img { max-width: min(65vw, 260px); }
+  .hero-buttons { flex-direction: row; flex-wrap: wrap; max-width: 440px; }
+  .hero-buttons .btn { flex: 1 1 140px; padding-inline: 1rem; }
+  .badge-pill { justify-content: center; text-align: left; }
+  .projects-header { align-items: stretch; }
+  .search-bar { max-width: none; }
+  .contact-info-card, .contact-form-card { padding: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

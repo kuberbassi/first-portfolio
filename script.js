@@ -163,7 +163,7 @@ function initGithubProjects() {
             console.error("Error fetching GitHub repos:", error);
             projectsContainer.innerHTML = `
                 <div class="error-card">
-                    <p>⚠️ Unable to load repositories live from GitHub API.</p>
+                    <p>Unable to load repositories from GitHub.</p>
                     <a href="https://github.com/${username}" target="_blank" rel="noopener" class="btn dark">View on GitHub</a>
                 </div>
             `;
@@ -183,8 +183,8 @@ function initGithubProjects() {
                 </div>
                 <p class="project-desc">${escapeHtml(repo.description || "Personal project and codebase repository.")}</p>
                 <div class="card-footer">
-                    <span class="stat">⭐ ${repo.stargazers_count}</span>
-                    <span class="stat">🍴 ${repo.forks_count}</span>
+                    <span class="stat"><i class="ph ph-star" aria-hidden="true"></i> ${repo.stargazers_count}</span>
+                    <span class="stat"><i class="ph ph-git-fork" aria-hidden="true"></i> ${repo.forks_count}</span>
                     <a href="${repo.html_url}" target="_blank" rel="noopener" class="repo-link">Source &rarr;</a>
                 </div>
             </div>
@@ -202,7 +202,7 @@ function initContactFeatures() {
             const email = "me@kuberbassi.com";
             navigator.clipboard.writeText(email).then(() => {
                 const originalText = copyBtn.innerText;
-                copyBtn.innerText = "✓ Email Copied!";
+                copyBtn.innerText = "Email copied";
                 copyBtn.classList.add('copied');
                 setTimeout(() => {
                     copyBtn.innerText = originalText;
